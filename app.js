@@ -31,3 +31,4 @@ function supprimerapprenant(bouton) {
 }
 // Fonctionnalité de recherche en cours de développement
 // Recherche d'un apprenant par son nom
+// Commentaire inutile pour tester git revert
